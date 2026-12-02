@@ -678,4 +678,3 @@ onto:ArtistaUrbano a owl:Class ;
     rdfs:label "Artista Urbano Español" ;
     rdfs:subClassOf wdt:Q5 .
 
-
