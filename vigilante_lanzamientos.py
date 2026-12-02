@@ -270,12 +270,12 @@ def obtener_lanzamientos_deezer(deezer_id: str) -> list[dict]:
     try:
         r = requests.get(
             f"https://api.deezer.com/artist/{deezer_id}/albums",
-            params={"limit": 25},
+            params={"limit": 10},
             timeout=10,
         )
         r.raise_for_status()
         albums = r.json().get("data", [])
-        albums.sort(key=lambda a: (a.get("release_date", ""), int(a.get("id", 0))), reverse=True)
+        albums.sort(key=lambda a: a.get("release_date", ""), reverse=True)
         return albums
     except Exception:
         return []
@@ -290,9 +290,8 @@ def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: 
     payload = {
         "title": titulo,
         "body": mensaje,
-        "icon": portada or "/icon-192.png",
+        "icon": "/icon-192.png",
         "badge": "/icon-192.png",
-        "image": portada or None,
         "url": url_destino,
     }
 
@@ -304,7 +303,7 @@ def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: 
             vapid_claims={"sub": VAPID_CLAIMS_EMAIL},
             ttl=86400,
         )
-        print(f"[WEB PUSH ENVIADO] {titulo}: {mensaje} -> {url_destino}")
+        print(f"[WEB PUSH ENVIADO] {titulo}: {mensaje}")
     except WebPushException as ex:
         print(f"[ERROR WEB PUSH] {ex}")
         if ex.response is not None:
@@ -361,14 +360,12 @@ def main():
                 tipo_raw = alb.get("record_type", "single")
                 tipo_es = {"single": "single", "ep": "EP", "album": "álbum"}.get(tipo_raw, "lanzamiento")
                 titulo_alb = alb.get("title", "Nuevo tema")
-                portada = alb.get("cover_big") or alb.get("cover_medium") or ""
                 ruta_relativa = f"/?album_id={requests.utils.quote(alb_id)}&artista={requests.utils.quote(nombre)}"
 
                 enviar_web_push(
                     titulo=f"🔥 Nuevo {tipo_es} de {nombre}",
                     mensaje=f"{titulo_alb} ({fecha_str})",
                     url_destino=ruta_relativa,
-                    portada=portada,
                 )
                 novedades_encontradas += 1
                 time.sleep(0.5)
