@@ -234,8 +234,7 @@
     "elio toffana": {
       "nombre": "Elio Toffana",
       "deezer_id": "1418380",
-      "albums_vistos": [
-      ]
+      "albums_vistos": []
     },
     "lil russia": {
       "nombre": "Lil Russia",
@@ -3957,5 +3956,5 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-02T20:51:21.485482+00:00"
+  "ultima_revision": "2026-12-02T21:13:59.461684+00:00"
 }
