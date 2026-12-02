@@ -1,0 +1,681 @@
+@prefix XSD: <http://www.w3.org/2001/XMLSchema#> .
+@prefix onto: <http://www.fdi.ucm.es/mia/sbc/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+
+onto: a owl:Ontology ;
+    rdfs:label "Ontología de la Escena Urbana Española" .
+
+onto:anios_activo a owl:DatatypeProperty .
+
+wd:Q104899640 a onto:ArtistaUrbano ;
+    rdfs:label "Yung Rajola" .
+
+wd:Q105769936 a onto:ArtistaUrbano ;
+    rdfs:label "Kaydy Cain" ;
+    onto:anios_activo 17 .
+
+wd:Q105812925 a onto:ArtistaUrbano ;
+    rdfs:label "Rels B" ;
+    onto:anios_activo 12 .
+
+wd:Q106359332 a onto:ArtistaUrbano ;
+    rdfs:label "Daura Mangara" .
+
+wd:Q106466274 a onto:ArtistaUrbano ;
+    rdfs:label "Bnet" .
+
+wd:Q106514732 a onto:ArtistaUrbano ;
+    rdfs:label "Cruz Cafuné" .
+
+wd:Q106917054 a onto:ArtistaUrbano ;
+    rdfs:label "Nyno chuquel" ;
+    onto:anios_activo 19 .
+
+wd:Q106976833 a onto:ArtistaUrbano ;
+    rdfs:label "Moody" ;
+    onto:anios_activo 10 .
+
+wd:Q107369447 a onto:ArtistaUrbano ;
+    rdfs:label "Soge Culebra" .
+
+wd:Q107399792 a onto:ArtistaUrbano ;
+    rdfs:label "Anqui" .
+
+wd:Q107399899 a onto:ArtistaUrbano ;
+    rdfs:label "El Noi de Tona" .
+
+wd:Q108294364 a onto:ArtistaUrbano ;
+    rdfs:label "La Queency" ;
+    onto:anios_activo 7 .
+
+wd:Q108619579 a onto:ArtistaUrbano ;
+    rdfs:label "Blake (Rapero)" .
+
+wd:Q108770186 a onto:ArtistaUrbano ;
+    rdfs:label "Elio Toffana" .
+
+wd:Q108902953 a onto:ArtistaUrbano ;
+    rdfs:label "Lil Russia" .
+
+wd:Q108907627 a onto:ArtistaUrbano ;
+    rdfs:label "Carlos Oviedo" .
+
+wd:Q108907639 a onto:ArtistaUrbano ;
+    rdfs:label "Xavier Martín" .
+
+wd:Q109302210 a onto:ArtistaUrbano ;
+    rdfs:label "Delaossa" .
+
+wd:Q110014365 a onto:ArtistaUrbano ;
+    rdfs:label "Bejo" .
+
+wd:Q110261417 a onto:ArtistaUrbano ;
+    rdfs:label "Cráneo" .
+
+wd:Q110391320 a onto:ArtistaUrbano ;
+    rdfs:label "Roberto Hoyo" .
+
+wd:Q110438419 a onto:ArtistaUrbano ;
+    rdfs:label "Ricard Soler i Roger" .
+
+wd:Q110671792 a onto:ArtistaUrbano ;
+    rdfs:label "SWIT EME" .
+
+wd:Q111798819 a onto:ArtistaUrbano ;
+    rdfs:label "Konfederated" .
+
+wd:Q11226017 a onto:ArtistaUrbano ;
+    rdfs:label "Kase.O" .
+
+wd:Q112608079 a onto:ArtistaUrbano ;
+    rdfs:label "LVL1" .
+
+wd:Q112913522 a onto:ArtistaUrbano ;
+    rdfs:label "Quevedo" ;
+    onto:anios_activo 7 .
+
+wd:Q114345038 a onto:ArtistaUrbano ;
+    rdfs:label "Prok" .
+
+wd:Q115236415 a onto:ArtistaUrbano ;
+    rdfs:label "Gazir" .
+
+wd:Q115252295 a onto:ArtistaUrbano ;
+    rdfs:label "Miss Raisa" .
+
+wd:Q115273514 a onto:ArtistaUrbano ;
+    rdfs:label "Ptazeta" .
+
+wd:Q115625251 a onto:ArtistaUrbano ;
+    rdfs:label "Telmo Idígoras" .
+
+wd:Q116832657 a onto:ArtistaUrbano ;
+    rdfs:label "Aigor" .
+
+wd:Q11684228 a onto:ArtistaUrbano ;
+    rdfs:label "Iñigo Muguruza Ugarte" ;
+    onto:anios_activo 42 .
+
+wd:Q11685164 a onto:ArtistaUrbano ;
+    rdfs:label "John Cobra" .
+
+wd:Q116975381 a onto:ArtistaUrbano ;
+    rdfs:label "Hard GZ" .
+
+wd:Q117439183 a onto:ArtistaUrbano ;
+    rdfs:label "Saiko" .
+
+wd:Q117912905 a onto:ArtistaUrbano ;
+    rdfs:label "Belén Barenys" .
+
+wd:Q118052672 a onto:ArtistaUrbano ;
+    rdfs:label "Bb trickz" ;
+    onto:anios_activo 3 .
+
+wd:Q118876438 a onto:ArtistaUrbano ;
+    rdfs:label "Jimena Amarillo" .
+
+wd:Q119491507 a onto:ArtistaUrbano ;
+    rdfs:label "Arce" .
+
+wd:Q119495127 a onto:ArtistaUrbano ;
+    rdfs:label "García MC" .
+
+wd:Q119495426 a onto:ArtistaUrbano ;
+    rdfs:label "Duke Sam" .
+
+wd:Q119495603 a onto:ArtistaUrbano ;
+    rdfs:label "Sokram" .
+
+wd:Q11954315 a onto:ArtistaUrbano ;
+    rdfs:label "Valtònyc" ;
+    onto:anios_activo 17 .
+
+wd:Q121437712 a onto:ArtistaUrbano ;
+    rdfs:label "High Paw" .
+
+wd:Q122213384 a onto:ArtistaUrbano ;
+    rdfs:label "El Jincho" .
+
+wd:Q12262870 a onto:ArtistaUrbano ;
+    rdfs:label "Maisha MC" .
+
+wd:Q12264989 a onto:ArtistaUrbano ;
+    rdfs:label "Odei Barroso" .
+
+wd:Q123183618 a onto:ArtistaUrbano ;
+    rdfs:label "xmaseda65" .
+
+wd:Q123186052 a onto:ArtistaUrbano ;
+    rdfs:label "Abhir Hathi" .
+
+wd:Q123257583 a onto:ArtistaUrbano ;
+    rdfs:label "Miranda" .
+
+wd:Q123495356 a onto:ArtistaUrbano ;
+    rdfs:label "Shaolin Monkey" .
+
+wd:Q123605254 a onto:ArtistaUrbano ;
+    rdfs:label "Laura Sam" .
+
+wd:Q123628 a onto:ArtistaUrbano ;
+    rdfs:label "Carlos Leal" ;
+    onto:anios_activo 36 .
+
+wd:Q12386084 a onto:ArtistaUrbano ;
+    rdfs:label "Charly J" .
+
+wd:Q12391803 a onto:ArtistaUrbano ;
+    rdfs:label "LeöKCh" .
+
+wd:Q124305881 a onto:ArtistaUrbano ;
+    rdfs:label "Annarce" .
+
+wd:Q124709163 a onto:ArtistaUrbano ;
+    rdfs:label "Ergo Pro" .
+
+wd:Q124709190 a onto:ArtistaUrbano ;
+    rdfs:label "Ill Pekeño" .
+
+wd:Q125778722 a onto:ArtistaUrbano ;
+    rdfs:label "Blessmon" .
+
+wd:Q126407154 a onto:ArtistaUrbano ;
+    rdfs:label "JC Reyes" ;
+    onto:anios_activo 9 .
+
+wd:Q127257122 a onto:ArtistaUrbano ;
+    rdfs:label "Yudith Porto" .
+
+wd:Q127433183 a onto:ArtistaUrbano ;
+    rdfs:label "Cyril Kamer" .
+
+wd:Q127695613 a onto:ArtistaUrbano ;
+    rdfs:label "Métrika" ;
+    onto:anios_activo 6 .
+
+wd:Q127979326 a onto:ArtistaUrbano ;
+    rdfs:label "Pau Brugada" .
+
+wd:Q128748469 a onto:ArtistaUrbano ;
+    rdfs:label "Skinny Flex" ;
+    onto:anios_activo 9 .
+
+wd:Q131468833 a onto:ArtistaUrbano ;
+    rdfs:label "Sombra Alor" .
+
+wd:Q131523425 a onto:ArtistaUrbano ;
+    rdfs:label "Hoke" .
+
+wd:Q131553641 a onto:ArtistaUrbano ;
+    rdfs:label "Fernando Costa" .
+
+wd:Q131624147 a onto:ArtistaUrbano ;
+    rdfs:label "Rabah Donquishoot" .
+
+wd:Q132457830 a onto:ArtistaUrbano ;
+    rdfs:label "David Menéndez" ;
+    onto:anios_activo 17 .
+
+wd:Q133897629 a onto:ArtistaUrbano ;
+    rdfs:label "Cano" ;
+    onto:anios_activo 8 .
+
+wd:Q134290489 a onto:ArtistaUrbano ;
+    rdfs:label "Volk Gz" .
+
+wd:Q134358968 a onto:ArtistaUrbano ;
+    rdfs:label "Ras Boti" .
+
+wd:Q134895776 a onto:ArtistaUrbano ;
+    rdfs:label "MAR" .
+
+wd:Q135438021 a onto:ArtistaUrbano ;
+    rdfs:label "Juicy Bae" .
+
+wd:Q136085134 a onto:ArtistaUrbano ;
+    rdfs:label "Silvia Sobe" .
+
+wd:Q136333132 a onto:ArtistaUrbano ;
+    rdfs:label "Houda Marrouch" .
+
+wd:Q139387589 a onto:ArtistaUrbano ;
+    rdfs:label "Blend B" .
+
+wd:Q139483916 a onto:ArtistaUrbano ;
+    rdfs:label "Mala Praxis" .
+
+wd:Q139550612 a onto:ArtistaUrbano ;
+    rdfs:label "Insulino Dependiente" .
+
+wd:Q139897268 a onto:ArtistaUrbano ;
+    rdfs:label "Kultama" .
+
+wd:Q140031355 a onto:ArtistaUrbano ;
+    rdfs:label "Q140031355" .
+
+wd:Q140046721 a onto:ArtistaUrbano ;
+    rdfs:label "Serko" .
+
+wd:Q140185887 a onto:ArtistaUrbano ;
+    rdfs:label "Montseny" .
+
+wd:Q140289252 a onto:ArtistaUrbano ;
+    rdfs:label "Q140289252" .
+
+wd:Q140401509 a onto:ArtistaUrbano ;
+    rdfs:label "l0rna" ;
+    onto:anios_activo 4 .
+
+wd:Q140475306 a onto:ArtistaUrbano ;
+    rdfs:label "Incrife" ;
+    onto:anios_activo 1 .
+
+wd:Q140522659 a onto:ArtistaUrbano ;
+    rdfs:label "Q140522659" .
+
+wd:Q1410435 a onto:ArtistaUrbano ;
+    rdfs:label "Porta" ;
+    onto:anios_activo 20 .
+
+wd:Q141443818 a onto:ArtistaUrbano ;
+    rdfs:label "Aska" ;
+    onto:anios_activo 0 .
+
+wd:Q141935554 a onto:ArtistaUrbano ;
+    rdfs:label "Q141935554" .
+
+wd:Q142143440 a onto:ArtistaUrbano ;
+    rdfs:label "Lara Taylor" .
+
+wd:Q1424420 a onto:ArtistaUrbano ;
+    rdfs:label "María Casado Paredes" ;
+    onto:anios_activo 27 .
+
+wd:Q16647660 a onto:ArtistaUrbano ;
+    rdfs:label "Walkiria Espino" ;
+    onto:anios_activo 13 .
+
+wd:Q17543586 a onto:ArtistaUrbano ;
+    rdfs:label "Rayden" .
+
+wd:Q18022440 a onto:ArtistaUrbano ;
+    rdfs:label "Dareysteel" ;
+    onto:anios_activo 28 .
+
+wd:Q1824158 a onto:ArtistaUrbano ;
+    rdfs:label "John Talabot" .
+
+wd:Q20013076 a onto:ArtistaUrbano ;
+    rdfs:label "Ambkor" .
+
+wd:Q20018319 a onto:ArtistaUrbano ;
+    rdfs:label "Sharif Fernández Méndez" ;
+    onto:anios_activo 32 .
+
+wd:Q21011285 a onto:ArtistaUrbano ;
+    rdfs:label "Día Sexto" .
+
+wd:Q22905726 a onto:ArtistaUrbano ;
+    rdfs:label "Yung Beef" ;
+    onto:anios_activo 16 .
+
+wd:Q23008461 a onto:ArtistaUrbano ;
+    rdfs:label "Kaze" .
+
+wd:Q2382797 a onto:ArtistaUrbano ;
+    rdfs:label "Mucho Muchacho" ;
+    onto:anios_activo 34 .
+
+wd:Q24042644 a onto:ArtistaUrbano ;
+    rdfs:label "Guillermo Rodríguez Godínez" ;
+    onto:anios_activo 17 .
+
+wd:Q24258727 a onto:ArtistaUrbano ;
+    rdfs:label "Mirela Payret" .
+
+wd:Q24576839 a onto:ArtistaUrbano ;
+    rdfs:label "Neidos" .
+
+wd:Q24576862 a onto:ArtistaUrbano ;
+    rdfs:label "Microbio" .
+
+wd:Q24627288 a onto:ArtistaUrbano ;
+    rdfs:label "Hevi" .
+
+wd:Q24960702 a onto:ArtistaUrbano ;
+    rdfs:label "C. Tangana" .
+
+wd:Q257403 a onto:ArtistaUrbano ;
+    rdfs:label "Mala Rodríguez" ;
+    onto:anios_activo 30 .
+
+wd:Q28325058 a onto:ArtistaUrbano ;
+    rdfs:label "King Dest" ;
+    onto:anios_activo 19 .
+
+wd:Q2837879 a onto:ArtistaUrbano ;
+    rdfs:label "Cres" .
+
+wd:Q28502353 a onto:ArtistaUrbano ;
+    rdfs:label "Seih" .
+
+wd:Q28517564 a onto:ArtistaUrbano ;
+    rdfs:label "Rebel" .
+
+wd:Q28864892 a onto:ArtistaUrbano ;
+    rdfs:label "Gata Cattana" ;
+    onto:anios_activo 14 .
+
+wd:Q2886801 a onto:ArtistaUrbano ;
+    rdfs:label "Erik B" .
+
+wd:Q2893979 a onto:ArtistaUrbano ;
+    rdfs:label "Pablo Hasél" ;
+    onto:anios_activo 21 .
+
+wd:Q29870720 a onto:ArtistaUrbano ;
+    rdfs:label "Jarfaiter" ;
+    onto:anios_activo 14 .
+
+wd:Q30149753 a onto:ArtistaUrbano ;
+    rdfs:label "Gatom" .
+
+wd:Q30149754 a onto:ArtistaUrbano ;
+    rdfs:label "La Basu" .
+
+wd:Q30337066 a onto:ArtistaUrbano ;
+    rdfs:label "Soen" .
+
+wd:Q3049967 a onto:ArtistaUrbano ;
+    rdfs:label "Haze" .
+
+wd:Q30731393 a onto:ArtistaUrbano ;
+    rdfs:label "Caballero" ;
+    onto:anios_activo 19 .
+
+wd:Q3087850 a onto:ArtistaUrbano ;
+    rdfs:label "Juan Magán" ;
+    onto:anios_activo 17 .
+
+wd:Q30917282 a onto:ArtistaUrbano ;
+    rdfs:label "Dr. Loncho" ;
+    onto:anios_activo 25 .
+
+wd:Q32920681 a onto:ArtistaUrbano ;
+    rdfs:label "Iker Beñaran" .
+
+wd:Q3393069 a onto:ArtistaUrbano ;
+    rdfs:label "Aid Alonso" ;
+    onto:anios_activo 23 .
+
+wd:Q3395156 a onto:ArtistaUrbano ;
+    rdfs:label "Shotta" .
+
+wd:Q3419713 a onto:ArtistaUrbano ;
+    rdfs:label "Rapsusklei" .
+
+wd:Q3574382 a onto:ArtistaUrbano ;
+    rdfs:label "ZPU" .
+
+wd:Q3820716 a onto:ArtistaUrbano ;
+    rdfs:label "El Chojin" ;
+    onto:anios_activo 34 .
+
+wd:Q385357 a onto:ArtistaUrbano ;
+    rdfs:label "Nach" ;
+    onto:anios_activo 32 .
+
+wd:Q42716817 a onto:ArtistaUrbano ;
+    rdfs:label "Lildami" ;
+    onto:anios_activo 12 .
+
+wd:Q47183728 a onto:ArtistaUrbano ;
+    rdfs:label "Toni Sánchez" .
+
+wd:Q513911 a onto:ArtistaUrbano ;
+    rdfs:label "Jesé Rodríguez" ;
+    onto:anios_activo 15 .
+
+wd:Q51876693 a onto:ArtistaUrbano ;
+    rdfs:label "Marsso" .
+
+wd:Q5483188 a onto:ArtistaUrbano ;
+    rdfs:label "El Hermano L" .
+
+wd:Q54912079 a onto:ArtistaUrbano ;
+    rdfs:label "SHÉ" .
+
+wd:Q55185303 a onto:ArtistaUrbano ;
+    rdfs:label "Ayax" .
+
+wd:Q55739219 a onto:ArtistaUrbano ;
+    rdfs:label "Jaime Lorente" ;
+    onto:anios_activo 10 .
+
+wd:Q5679350 a onto:ArtistaUrbano ;
+    rdfs:label "Legendario" .
+
+wd:Q5729554 a onto:ArtistaUrbano ;
+    rdfs:label "Black Bee" .
+
+wd:Q57414244 a onto:ArtistaUrbano ;
+    rdfs:label "Kidd Keo" ;
+    onto:anios_activo 12 .
+
+wd:Q574733 a onto:ArtistaUrbano ;
+    rdfs:label "Aloy" .
+
+wd:Q5789996 a onto:ArtistaUrbano ;
+    rdfs:label "Costa" ;
+    onto:anios_activo 23 .
+
+wd:Q5796281 a onto:ArtistaUrbano ;
+    rdfs:label "César López Díaz" .
+
+wd:Q5798052 a onto:ArtistaUrbano ;
+    rdfs:label "Dani Ro" .
+
+wd:Q5799728 a onto:ArtistaUrbano ;
+    rdfs:label "Dave Bee" .
+
+wd:Q5802492 a onto:ArtistaUrbano ;
+    rdfs:label "Demonio (MC)" .
+
+wd:Q5812156 a onto:ArtistaUrbano ;
+    rdfs:label "Dobleache" ;
+    onto:anios_activo 35 .
+
+wd:Q5819244 a onto:ArtistaUrbano ;
+    rdfs:label "Eduardo García Martínez" ;
+    onto:anios_activo 26 .
+
+wd:Q5820416 a onto:ArtistaUrbano ;
+    rdfs:label "Ego" .
+
+wd:Q5822281 a onto:ArtistaUrbano ;
+    rdfs:label "El Langui" .
+
+wd:Q5859820 a onto:ArtistaUrbano ;
+    rdfs:label "Trad Montana" ;
+    onto:anios_activo 34 .
+
+wd:Q5870776 a onto:ArtistaUrbano ;
+    rdfs:label "Fuethefirst" ;
+    onto:anios_activo 32 .
+
+wd:Q59574271 a onto:ArtistaUrbano ;
+    rdfs:label "Beret" .
+
+wd:Q5960504 a onto:ArtistaUrbano ;
+    rdfs:label "Korazón Crudo" ;
+    onto:anios_activo 29 .
+
+wd:Q59706126 a onto:ArtistaUrbano ;
+    rdfs:label "Eneko Axpe" .
+
+wd:Q5978311 a onto:ArtistaUrbano ;
+    rdfs:label "Locus Amenus" .
+
+wd:Q5978522 a onto:ArtistaUrbano ;
+    rdfs:label "Lom-C" .
+
+wd:Q5985262 a onto:ArtistaUrbano ;
+    rdfs:label "Látex Diamond" .
+
+wd:Q5989362 a onto:ArtistaUrbano ;
+    rdfs:label "Madnass" .
+
+wd:Q6025542 a onto:ArtistaUrbano ;
+    rdfs:label "Mr. Kaos" .
+
+wd:Q6025601 a onto:ArtistaUrbano ;
+    rdfs:label "Mr. Rango" ;
+    onto:anios_activo 37 .
+
+wd:Q6041054 a onto:ArtistaUrbano ;
+    rdfs:label "Nerviozzo" ;
+    onto:anios_activo 31 .
+
+wd:Q6042976 a onto:ArtistaUrbano ;
+    rdfs:label "Niko" .
+
+wd:Q6056328 a onto:ArtistaUrbano ;
+    rdfs:label "Pablo Pila" ;
+    onto:anios_activo 23 .
+
+wd:Q60608203 a onto:ArtistaUrbano ;
+    rdfs:label "Iker Villa" .
+
+wd:Q6093473 a onto:ArtistaUrbano ;
+    rdfs:label "Puto Loko" .
+
+wd:Q6094782 a onto:ArtistaUrbano ;
+    rdfs:label "Quilate (MC)" ;
+    onto:anios_activo 26 .
+
+wd:Q60969745 a onto:ArtistaUrbano ;
+    rdfs:label "Kizaru" ;
+    onto:anios_activo 16 .
+
+wd:Q6169232 a onto:ArtistaUrbano ;
+    rdfs:label "Xhelazz" .
+
+wd:Q6172005 a onto:ArtistaUrbano ;
+    rdfs:label "Zénit" ;
+    onto:anios_activo 34 .
+
+wd:Q61754879 a onto:ArtistaUrbano ;
+    rdfs:label "La Omega" .
+
+wd:Q62010090 a onto:ArtistaUrbano ;
+    rdfs:label "Albany" .
+
+wd:Q63284000 a onto:ArtistaUrbano ;
+    rdfs:label "Bastet" .
+
+wd:Q63368412 a onto:ArtistaUrbano ;
+    rdfs:label "JPelirrojo" ;
+    onto:anios_activo 20 .
+
+wd:Q638253 a onto:ArtistaUrbano ;
+    rdfs:label "ToteKing" ;
+    onto:anios_activo 27 .
+
+wd:Q63828032 a onto:ArtistaUrbano ;
+    rdfs:label "Pablo Pérez Rueda" .
+
+wd:Q65204110 a onto:ArtistaUrbano ;
+    rdfs:label "Tesa" .
+
+wd:Q66911400 a onto:ArtistaUrbano ;
+    rdfs:label "Don Patricio" ;
+    onto:anios_activo 10 .
+
+wd:Q69428760 a onto:ArtistaUrbano ;
+    rdfs:label "Anier" .
+
+wd:Q77262424 a onto:ArtistaUrbano ;
+    rdfs:label "Lorenzo Macías" .
+
+wd:Q7818357 a onto:ArtistaUrbano ;
+    rdfs:label "Tomás Moreno Romero" .
+
+wd:Q81049895 a onto:ArtistaUrbano ;
+    rdfs:label "Xatiro" .
+
+wd:Q8205491 a onto:ArtistaUrbano ;
+    rdfs:label "Artes 1'29" ;
+    onto:anios_activo 27 .
+
+wd:Q86535496 a onto:ArtistaUrbano ;
+    rdfs:label "Santa Salut" ;
+    onto:anios_activo 9 .
+
+wd:Q87409840 a onto:ArtistaUrbano ;
+    rdfs:label "JazzWoman" .
+
+wd:Q8773214 a onto:ArtistaUrbano ;
+    rdfs:label "El Niño" .
+
+wd:Q88388857 a onto:ArtistaUrbano ;
+    rdfs:label "Sara Socas" ;
+    onto:anios_activo 9 .
+
+wd:Q89832 a onto:ArtistaUrbano ;
+    rdfs:label "Farid Bang" .
+
+wd:Q9002234 a onto:ArtistaUrbano ;
+    rdfs:label "Hate" ;
+    onto:anios_activo 30 .
+
+wd:Q9016223 a onto:ArtistaUrbano ;
+    rdfs:label "Juaninacka" ;
+    onto:anios_activo 28 .
+
+wd:Q9076888 a onto:ArtistaUrbano ;
+    rdfs:label "Shuga Wuga" .
+
+wd:Q94158469 a onto:ArtistaUrbano ;
+    rdfs:label "Julieta Itoiz" .
+
+wd:Q94696999 a onto:ArtistaUrbano ;
+    rdfs:label "La Furia" .
+
+wd:Q96773563 a onto:ArtistaUrbano ;
+    rdfs:label "Kyne" .
+
+wd:Q98098732 a onto:ArtistaUrbano ;
+    rdfs:label "Erika Dos Santos" .
+
+wd:Q99850577 a onto:ArtistaUrbano ;
+    rdfs:label "Abram" .
+
+onto:ArtistaUrbano a owl:Class ;
+    rdfs:label "Artista Urbano Español" ;
+    rdfs:subClassOf wdt:Q5 .
+
+
