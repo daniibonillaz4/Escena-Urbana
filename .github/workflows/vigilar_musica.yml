@@ -1,0 +1,40 @@
+name: Vigilante Web Push (Escena Urbana)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # Revisa automáticamente cada 6 horas
+  workflow_dispatch:        # Permite lanzarlo manualmente cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  comprobar-novedades:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install rdflib requests pywebpush
+
+      - name: Ejecutar vigilante sobre el grafo RDF
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
+          RUTA_ONTOLOGIA: "escena_urbana_ontology.ttl"
+        run: python vigilante_lanzamientos.py
+
+      - name: Guardar historial actualizado en el repo
+        run: |
+          git config user.name "EscenaUrbanaBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add estado_lanzamientos.json
+          git diff --staged --quiet || git commit -m "Actualizar estado de lanzamientos"
+          git push
