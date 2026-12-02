@@ -20,7 +20,7 @@ RUTA_ONTOLOGIA = os.environ.get("RUTA_ONTOLOGIA", "escena_urbana_ontology.ttl").
 RUTA_ESTADO = Path("estado_lanzamientos.json")
 
 DIAS_PRIMERA_VEZ = 3        # En la 1ª ejecución solo avisa de temas de los últimos 3 días
-VENTANA_DIAS_NOVEDAD = 21   # Evita falsos avisos por reediciones antiguas
+VENTANA_DIAS_NOVEDAD = 7   # Evita falsos avisos por reediciones antiguas
 USER_AGENT = "EscenaUrbanaWatcher/1.0 (UCM-SBC)"
 
 ONTO = Namespace("http://www.fdi.ucm.es/mia/sbc/ontology/")
