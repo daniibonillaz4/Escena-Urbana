@@ -234,7 +234,18 @@
     "elio toffana": {
       "nombre": "Elio Toffana",
       "deezer_id": "1418380",
-      "albums_vistos": []
+      "albums_vistos": [
+        "1151868261",
+        "149602962",
+        "381897777",
+        "577773631",
+        "70370532",
+        "76364272",
+        "973644371",
+        "973649071",
+        "973649091",
+        "973649101"
+      ]
     },
     "lil russia": {
       "nombre": "Lil Russia",
@@ -3954,7 +3965,12 @@
         "976511921",
         "982084211"
       ]
+    },
+    "houda marrouch": {
+      "nombre": "Houda Marrouch",
+      "deezer_id": "96168302",
+      "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-02T21:13:59.461684+00:00"
+  "ultima_revision": "2026-12-02T21:17:54.839714+00:00"
 }
