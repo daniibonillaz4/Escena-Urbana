@@ -362,11 +362,27 @@ def main():
                 tipo_es = {"single": "single", "ep": "EP", "album": "álbum"}.get(tipo_raw, "lanzamiento")
                 titulo_alb = alb.get("title", "Nuevo tema")
                 portada = alb.get("cover_big") or alb.get("cover_medium") or ""
-                ruta_relativa = f"/?artista={requests.utils.quote(nombre)}"
+
+                # Consultar pistas del lanzamiento para enlazar directamente al tema y su fragmento de 30s
+                track_id_param = ""
+                titulo_mostrar = titulo_alb
+                try:
+                    r_tr = requests.get(f"https://api.deezer.com/album/{alb_id}/tracks", params={"limit": 5}, timeout=8).json()
+                    pistas = r_tr.get("data", [])
+                    if pistas:
+                        primera = pistas[0]
+                        if primera.get("id"):
+                            track_id_param = f"&track_id={primera['id']}"
+                        if len(pistas) == 1 and primera.get("title"):
+                            titulo_mostrar = primera["title"]
+                except Exception:
+                    pass
+
+                ruta_relativa = f"/?album_id={alb_id}{track_id_param}&artista={requests.utils.quote(nombre)}"
 
                 enviar_web_push(
                     titulo=f"🔥 Nuevo {tipo_es} de {nombre}",
-                    mensaje=f"{titulo_alb} ({fecha_str})",
+                    mensaje=f"{titulo_mostrar} · Pulsa para escuchar 30s",
                     url_destino=ruta_relativa,
                     portada=portada,
                 )
@@ -392,3 +408,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
