@@ -270,12 +270,12 @@ def obtener_lanzamientos_deezer(deezer_id: str) -> list[dict]:
     try:
         r = requests.get(
             f"https://api.deezer.com/artist/{deezer_id}/albums",
-            params={"limit": 10},
+            params={"limit": 25},
             timeout=10,
         )
         r.raise_for_status()
         albums = r.json().get("data", [])
-        albums.sort(key=lambda a: a.get("release_date", ""), reverse=True)
+        albums.sort(key=lambda a: (a.get("release_date", ""), int(a.get("id", 0))), reverse=True)
         return albums
     except Exception:
         return []
@@ -304,7 +304,7 @@ def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: 
             vapid_claims={"sub": VAPID_CLAIMS_EMAIL},
             ttl=86400,
         )
-        print(f"[WEB PUSH ENVIADO] {titulo}: {mensaje}")
+        print(f"[WEB PUSH ENVIADO] {titulo}: {mensaje} -> {url_destino}")
     except WebPushException as ex:
         print(f"[ERROR WEB PUSH] {ex}")
         if ex.response is not None:
@@ -362,7 +362,7 @@ def main():
                 tipo_es = {"single": "single", "ep": "EP", "album": "álbum"}.get(tipo_raw, "lanzamiento")
                 titulo_alb = alb.get("title", "Nuevo tema")
                 portada = alb.get("cover_big") or alb.get("cover_medium") or ""
-                ruta_relativa = f"/?artista={requests.utils.quote(nombre)}"
+                ruta_relativa = f"/?album_id={requests.utils.quote(alb_id)}&artista={requests.utils.quote(nombre)}"
 
                 enviar_web_push(
                     titulo=f"🔥 Nuevo {tipo_es} de {nombre}",
