@@ -20,7 +20,7 @@ RUTA_ONTOLOGIA = os.environ.get("RUTA_ONTOLOGIA", "escena_urbana_ontology.ttl").
 RUTA_ESTADO = Path("estado_lanzamientos.json")
 
 DIAS_PRIMERA_VEZ = 3        # En la 1ª ejecución solo avisa de temas de los últimos 3 días
-VENTANA_DIAS_NOVEDAD = 7   # Evita falsos avisos por reediciones antiguas
+VENTANA_DIAS_NOVEDAD = 7    # Ventana de novedades (últimos 7 días)
 USER_AGENT = "EscenaUrbanaWatcher/1.0 (UCM-SBC)"
 
 ONTO = Namespace("http://www.fdi.ucm.es/mia/sbc/ontology/")
@@ -310,6 +310,31 @@ def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: 
             print("Detalle servidor push:", ex.response.status_code, ex.response.text)
 
 
+def filtrar_novedades_7_dias(items: list[dict], hoy) -> list[dict]:
+    vigentes = {}
+    for item in items:
+        alb_id = str(item.get("album_id", "")).strip()
+        fecha_str = str(item.get("fecha", "")).strip()
+        if not alb_id or not fecha_str:
+            continue
+        try:
+            fecha_lanz = datetime.strptime(fecha_str, "%Y-%m-%d").date()
+            antiguedad_dias = (hoy - fecha_lanz).days
+        except ValueError:
+            continue
+
+        if 0 <= antiguedad_dias <= VENTANA_DIAS_NOVEDAD:
+            vigentes[alb_id] = {
+                "album_id": alb_id,
+                "artista": str(item.get("artista", "")).strip(),
+                "titulo": str(item.get("titulo", "Nuevo tema")).strip(),
+                "tipo": str(item.get("tipo", "lanzamiento")).strip(),
+                "fecha": fecha_str,
+            }
+
+    return sorted(vigentes.values(), key=lambda x: (x["fecha"], x["album_id"]), reverse=True)
+
+
 def main():
     hoy = datetime.now(timezone.utc).date()
     primera_ejecucion = not RUTA_ESTADO.exists()
@@ -317,7 +342,14 @@ def main():
     if RUTA_ESTADO.exists():
         estado = json.loads(RUTA_ESTADO.read_text(encoding="utf-8"))
     else:
-        estado = {"artistas": {}, "ultima_revision": None}
+        estado = {"artistas": {}, "novedades_recientes": [], "ultima_revision": None}
+
+    estado.setdefault("artistas", {})
+    novedades_map = {
+        str(x.get("album_id", "")): x
+        for x in estado.get("novedades_recientes", [])
+        if x.get("album_id")
+    }
 
     artistas_ttl = cargar_artistas_desde_ttl(RUTA_ONTOLOGIA)
     print(f"Artistas cargados desde la ontología: {len(artistas_ttl)}")
@@ -344,10 +376,12 @@ def main():
         for alb in albums:
             alb_id = str(alb.get("id", ""))
             fecha_str = alb.get("release_date", "")
-            if not alb_id or alb_id in vistos:
+            if not alb_id:
                 continue
 
-            vistos.add(alb_id)
+            tipo_raw = alb.get("record_type", "single")
+            tipo_es = {"single": "single", "ep": "EP", "album": "álbum"}.get(tipo_raw, "lanzamiento")
+            titulo_alb = alb.get("title", "Nuevo tema")
 
             try:
                 fecha_lanz = datetime.strptime(fecha_str, "%Y-%m-%d").date()
@@ -355,11 +389,23 @@ def main():
             except ValueError:
                 antiguedad_dias = 999
 
+            # Mantener en el histórico de 7 días cualquier estreno de la última semana
+            if 0 <= antiguedad_dias <= VENTANA_DIAS_NOVEDAD:
+                novedades_map[alb_id] = {
+                    "album_id": alb_id,
+                    "artista": nombre,
+                    "titulo": titulo_alb,
+                    "tipo": tipo_es,
+                    "fecha": fecha_str,
+                }
+
+            if alb_id in vistos:
+                continue
+
+            vistos.add(alb_id)
+
             umbral_dias = DIAS_PRIMERA_VEZ if primera_ejecucion else VENTANA_DIAS_NOVEDAD
             if 0 <= antiguedad_dias <= umbral_dias:
-                tipo_raw = alb.get("record_type", "single")
-                tipo_es = {"single": "single", "ep": "EP", "album": "álbum"}.get(tipo_raw, "lanzamiento")
-                titulo_alb = alb.get("title", "Nuevo tema")
                 ruta_relativa = f"/?album_id={requests.utils.quote(alb_id)}&artista={requests.utils.quote(nombre)}"
 
                 enviar_web_push(
@@ -374,6 +420,7 @@ def main():
         estado["artistas"][clave] = reg
         time.sleep(0.15)
 
+    estado["novedades_recientes"] = filtrar_novedades_7_dias(list(novedades_map.values()), hoy)
     estado["ultima_revision"] = datetime.now(timezone.utc).isoformat()
     RUTA_ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -389,4 +436,3 @@ def main():
 
 if __name__ == "__main__":
     main()
- 
