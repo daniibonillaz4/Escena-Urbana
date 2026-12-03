@@ -281,7 +281,7 @@ def obtener_lanzamientos_deezer(deezer_id: str) -> list[dict]:
         return []
 
 
-def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: str = ""):
+def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: str = "", tag: str = ""):
     if not VAPID_PRIVATE_KEY or not PUSH_SUBSCRIPTION_RAW:
         print(f"[SIMULACIÓN WEB PUSH] {titulo} -> {mensaje} ({url_destino})")
         return
@@ -293,6 +293,7 @@ def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: 
         "icon": "/icon-192.png",
         "badge": "/icon-192.png",
         "url": url_destino,
+        "tag": tag or f"urbano-{int(time.time() * 1000)}",
     }
 
     try:
@@ -308,7 +309,6 @@ def enviar_web_push(titulo: str, mensaje: str, url_destino: str = "/", portada: 
         print(f"[ERROR WEB PUSH] {ex}")
         if ex.response is not None:
             print("Detalle servidor push:", ex.response.status_code, ex.response.text)
-
 
 def filtrar_novedades_7_dias(items: list[dict], hoy) -> list[dict]:
     vigentes = {}
@@ -412,9 +412,10 @@ def main():
                     titulo=f"🔥 Nuevo {tipo_es} de {nombre}",
                     mensaje=f"{titulo_alb} ({fecha_str})",
                     url_destino=ruta_relativa,
+                    tag=f"album-{alb_id}",
                 )
                 novedades_encontradas += 1
-                time.sleep(0.5)
+                time.sleep(1.5)
 
         reg["albums_vistos"] = sorted(vistos)
         estado["artistas"][clave] = reg
