@@ -556,6 +556,7 @@
       "albums_vistos": [
         "1054106672",
         "1076323722",
+        "1151657661",
         "289518712",
         "309503237",
         "466244965",
@@ -3983,8 +3984,15 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-03T19:52:45.113587+00:00",
+  "ultima_revision": "2026-12-04T02:08:41.271538+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1151657661",
+      "artista": "Ptazeta",
+      "titulo": "MONALISA",
+      "tipo": "single",
+      "fecha": "2026-12-04"
+    },
     {
       "album_id": "1146057521",
       "artista": "Sombra Alor",
@@ -4033,27 +4041,6 @@
       "titulo": "Not Reaching back",
       "tipo": "single",
       "fecha": "2026-11-27"
-    },
-    {
-      "album_id": "1150849501",
-      "artista": "Lara Taylor",
-      "titulo": "AXIS",
-      "tipo": "álbum",
-      "fecha": "2026-11-26"
-    },
-    {
-      "album_id": "1150636241",
-      "artista": "Haze",
-      "titulo": "Paz y Amor",
-      "tipo": "single",
-      "fecha": "2026-11-26"
-    },
-    {
-      "album_id": "1149289181",
-      "artista": "Cyril Kamer",
-      "titulo": "MISIÓN 2",
-      "tipo": "single",
-      "fecha": "2026-11-26"
     }
   ]
 }
