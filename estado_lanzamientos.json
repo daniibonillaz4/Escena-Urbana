@@ -3987,7 +3987,7 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-04T19:01:25.229247+00:00",
+  "ultima_revision": "2026-12-05T01:16:13.337935+00:00",
   "novedades_recientes": [
     {
       "album_id": "1160034871",
@@ -4030,34 +4030,6 @@
       "titulo": "Anelka",
       "tipo": "single",
       "fecha": "2026-12-01"
-    },
-    {
-      "album_id": "1156242891",
-      "artista": "Skinny Flex",
-      "titulo": "GHETTO II",
-      "tipo": "single",
-      "fecha": "2026-11-27"
-    },
-    {
-      "album_id": "1153707301",
-      "artista": "Hoke",
-      "titulo": "Amazing Grace",
-      "tipo": "single",
-      "fecha": "2026-11-27"
-    },
-    {
-      "album_id": "1144214331",
-      "artista": "Ill Pekeño",
-      "titulo": "Un Balón Perdido En El Punto",
-      "tipo": "single",
-      "fecha": "2026-11-27"
-    },
-    {
-      "album_id": "1139166171",
-      "artista": "Belén Barenys",
-      "titulo": "Not Reaching back",
-      "tipo": "single",
-      "fecha": "2026-11-27"
     }
   ]
 }
