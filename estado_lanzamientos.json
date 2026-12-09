@@ -3791,6 +3791,7 @@
         "110645732",
         "1116777572",
         "115586262",
+        "1161760822",
         "120387532",
         "290082672",
         "320278417",
@@ -4020,8 +4021,15 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-08T18:58:53.893334+00:00",
+  "ultima_revision": "2026-12-09T01:15:00.844389+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1161760822",
+      "artista": "Sara Socas",
+      "titulo": "GLWPWEAR SESSIONS #08",
+      "tipo": "single",
+      "fecha": "2026-12-08"
+    },
     {
       "album_id": "1145391431",
       "artista": "Aloy",
@@ -4056,20 +4064,6 @@
       "titulo": "Con lo poco",
       "tipo": "single",
       "fecha": "2026-12-03"
-    },
-    {
-      "album_id": "1154770451",
-      "artista": "l0rna",
-      "titulo": "Automático",
-      "tipo": "single",
-      "fecha": "2026-12-01"
-    },
-    {
-      "album_id": "1151868261",
-      "artista": "Elio Toffana",
-      "titulo": "Anelka",
-      "tipo": "single",
-      "fecha": "2026-12-01"
     }
   ]
 }
