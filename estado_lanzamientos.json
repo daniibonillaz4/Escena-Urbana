@@ -777,6 +777,7 @@
       "albums_vistos": [
         "1114449232",
         "1114449932",
+        "1161924582",
         "812279151",
         "822772021",
         "822775171",
@@ -4025,8 +4026,15 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-10T13:41:21.571269+00:00",
+  "ultima_revision": "2026-12-10T19:18:59.331836+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1161924582",
+      "artista": "Arce",
+      "titulo": "Runners",
+      "tipo": "single",
+      "fecha": "2026-12-10"
+    },
     {
       "album_id": "1161760822",
       "artista": "Sara Socas",
