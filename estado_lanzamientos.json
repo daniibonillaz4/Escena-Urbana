@@ -479,6 +479,7 @@
       "albums_vistos": [
         "1128730151",
         "1151557611",
+        "1164979882",
         "391803677",
         "557379672",
         "663192151",
@@ -978,6 +979,7 @@
         "1038653812",
         "1041286672",
         "1114039352",
+        "1149767011",
         "284785652",
         "338883657",
         "380805547",
@@ -2679,6 +2681,7 @@
         "1075738972",
         "1075742332",
         "1123714052",
+        "1167195262",
         "499495531",
         "612607042",
         "614416682",
@@ -3148,6 +3151,7 @@
       "nombre": "Beret",
       "deezer_id": "10110184",
       "albums_vistos": [
+        "1156539631",
         "116214252",
         "248441242",
         "276480502",
@@ -4026,12 +4030,33 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-10T19:18:59.331836+00:00",
+  "ultima_revision": "2026-12-11T01:27:27.880308+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1164979882",
+      "artista": "Quevedo",
+      "titulo": "PBR ELBAIFO",
+      "tipo": "single",
+      "fecha": "2026-12-11"
+    },
+    {
+      "album_id": "1156539631",
+      "artista": "Beret",
+      "titulo": "Dime",
+      "tipo": "single",
+      "fecha": "2026-12-11"
+    },
     {
       "album_id": "1161924582",
       "artista": "Arce",
       "titulo": "Runners",
+      "tipo": "single",
+      "fecha": "2026-12-10"
+    },
+    {
+      "album_id": "1149767011",
+      "artista": "xmaseda65",
+      "titulo": "SAY MA NAME",
       "tipo": "single",
       "fecha": "2026-12-10"
     },
@@ -4069,13 +4094,6 @@
       "titulo": "MONALISA",
       "tipo": "single",
       "fecha": "2026-12-04"
-    },
-    {
-      "album_id": "1146057521",
-      "artista": "Sombra Alor",
-      "titulo": "Con lo poco",
-      "tipo": "single",
-      "fecha": "2026-12-03"
     }
   ]
 }
