@@ -4032,7 +4032,7 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-11T19:15:51.561623+00:00",
+  "ultima_revision": "2026-12-12T01:25:23.754947+00:00",
   "novedades_recientes": [
     {
       "album_id": "1166998192",
@@ -4096,27 +4096,6 @@
       "titulo": "10 MILA ORE",
       "tipo": "single",
       "fecha": "2026-12-08"
-    },
-    {
-      "album_id": "1160034871",
-      "artista": "Santa Salut",
-      "titulo": "Contra Viento",
-      "tipo": "single",
-      "fecha": "2026-12-04"
-    },
-    {
-      "album_id": "1159150681",
-      "artista": "Moody",
-      "titulo": "dankbar & allein",
-      "tipo": "single",
-      "fecha": "2026-12-04"
-    },
-    {
-      "album_id": "1151657661",
-      "artista": "Ptazeta",
-      "titulo": "MONALISA",
-      "tipo": "single",
-      "fecha": "2026-12-04"
     }
   ]
 }
