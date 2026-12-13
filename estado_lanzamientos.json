@@ -3392,6 +3392,7 @@
       "nombre": "Zénit",
       "deezer_id": "338434541",
       "albums_vistos": [
+        "1167416992",
         "180918432",
         "189173782",
         "191154072",
@@ -4032,8 +4033,15 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-13T01:34:52.295009+00:00",
+  "ultima_revision": "2026-12-13T07:55:28.486647+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1167416992",
+      "artista": "Zénit",
+      "titulo": "Torre De Babel 20 Aniversario",
+      "tipo": "álbum",
+      "fecha": "2026-12-13"
+    },
     {
       "album_id": "1166998192",
       "artista": "Sokram",
