@@ -4033,7 +4033,7 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-15T19:19:09.545749+00:00",
+  "ultima_revision": "2026-12-16T01:05:00.547476+00:00",
   "novedades_recientes": [
     {
       "album_id": "1167416992",
@@ -4090,20 +4090,6 @@
       "titulo": "GOI GERLARI",
       "tipo": "álbum",
       "fecha": "2026-12-09"
-    },
-    {
-      "album_id": "1161760822",
-      "artista": "Sara Socas",
-      "titulo": "GLWPWEAR SESSIONS #08",
-      "tipo": "single",
-      "fecha": "2026-12-08"
-    },
-    {
-      "album_id": "1145391431",
-      "artista": "Aloy",
-      "titulo": "10 MILA ORE",
-      "tipo": "single",
-      "fecha": "2026-12-08"
     }
   ]
 }
