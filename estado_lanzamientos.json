@@ -746,6 +746,7 @@
       "deezer_id": "73108432",
       "albums_vistos": [
         "1074679082",
+        "1160769091",
         "180044182",
         "627732701",
         "627732741",
@@ -1516,6 +1517,7 @@
       "albums_vistos": [
         "10769171",
         "1112138492",
+        "1171270692",
         "120913612",
         "122593762",
         "124703382",
@@ -4033,8 +4035,22 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-17T00:52:09.973772+00:00",
+  "ultima_revision": "2026-12-17T06:51:55.036406+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1171270692",
+      "artista": "Cano",
+      "titulo": "King of the Coast",
+      "tipo": "álbum",
+      "fecha": "2026-12-17"
+    },
+    {
+      "album_id": "1160769091",
+      "artista": "Jimena Amarillo",
+      "titulo": "Una llanura",
+      "tipo": "single",
+      "fecha": "2026-12-17"
+    },
     {
       "album_id": "1167416992",
       "artista": "Zénit",
