@@ -4033,7 +4033,7 @@
       ]
     }
   },
-  "ultima_revision": "2026-12-16T18:40:02.011026+00:00",
+  "ultima_revision": "2026-12-17T00:52:09.973772+00:00",
   "novedades_recientes": [
     {
       "album_id": "1167416992",
@@ -4083,13 +4083,6 @@
       "titulo": "MACHAKILL (feat. ILLIE) (REMIX)",
       "tipo": "single",
       "fecha": "2026-12-10"
-    },
-    {
-      "album_id": "1167788082",
-      "artista": "Gatom",
-      "titulo": "GOI GERLARI",
-      "tipo": "álbum",
-      "fecha": "2026-12-09"
     }
   ]
 }
