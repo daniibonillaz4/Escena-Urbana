@@ -1045,6 +1045,7 @@
       "nombre": "Shaolin Monkey",
       "deezer_id": "52938222",
       "albums_vistos": [
+        "1162477772",
         "475559385",
         "526888392",
         "533693382",
@@ -1309,6 +1310,7 @@
         "1117187872",
         "1134748261",
         "1149289181",
+        "1172653582",
         "775619071",
         "797969441",
         "804990021",
@@ -1363,6 +1365,7 @@
       "deezer_id": "7402482",
       "albums_vistos": [
         "11083492",
+        "1154570531",
         "120945542",
         "201503382",
         "41109911",
@@ -2030,6 +2033,7 @@
       "albums_vistos": [
         "1131823101",
         "114703752",
+        "1169851112",
         "220769492",
         "230699022",
         "244903112",
@@ -3119,6 +3123,7 @@
       "nombre": "Trad Montana",
       "deezer_id": "336141",
       "albums_vistos": [
+        "1169952342",
         "391361417",
         "398407477",
         "399490327",
@@ -4040,8 +4045,43 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-18T00:50:10.349095+00:00",
+  "ultima_revision": "2026-12-18T06:51:23.478861+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1172653582",
+      "artista": "Cyril Kamer",
+      "titulo": "Megan Foxxx",
+      "tipo": "single",
+      "fecha": "2026-12-18"
+    },
+    {
+      "album_id": "1169952342",
+      "artista": "Trad Montana",
+      "titulo": "Jefes 3 (Deluxe Edition)",
+      "tipo": "álbum",
+      "fecha": "2026-12-18"
+    },
+    {
+      "album_id": "1169851112",
+      "artista": "Día Sexto",
+      "titulo": "Tiempos de Cambio VIII",
+      "tipo": "single",
+      "fecha": "2026-12-18"
+    },
+    {
+      "album_id": "1162477772",
+      "artista": "Shaolin Monkey",
+      "titulo": "Reset",
+      "tipo": "single",
+      "fecha": "2026-12-18"
+    },
+    {
+      "album_id": "1154570531",
+      "artista": "Pau Brugada",
+      "titulo": "Cartes Oblidades",
+      "tipo": "single",
+      "fecha": "2026-12-18"
+    },
     {
       "album_id": "1171270692",
       "artista": "Cano",
