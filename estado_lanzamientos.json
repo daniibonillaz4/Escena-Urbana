@@ -4040,7 +4040,7 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-17T18:39:45.737523+00:00",
+  "ultima_revision": "2026-12-18T00:50:10.349095+00:00",
   "novedades_recientes": [
     {
       "album_id": "1171270692",
@@ -4083,27 +4083,6 @@
       "titulo": "Dime",
       "tipo": "single",
       "fecha": "2026-12-11"
-    },
-    {
-      "album_id": "1161924582",
-      "artista": "Arce",
-      "titulo": "Runners",
-      "tipo": "single",
-      "fecha": "2026-12-10"
-    },
-    {
-      "album_id": "1149767011",
-      "artista": "xmaseda65",
-      "titulo": "SAY MA NAME",
-      "tipo": "single",
-      "fecha": "2026-12-10"
-    },
-    {
-      "album_id": "1052177532",
-      "artista": "Skinny Flex",
-      "titulo": "MACHAKILL (feat. ILLIE) (REMIX)",
-      "tipo": "single",
-      "fecha": "2026-12-10"
     }
   ]
 }
