@@ -2319,6 +2319,7 @@
       "albums_vistos": [
         "104032472",
         "1108248992",
+        "1173114692",
         "117782272",
         "123094782",
         "13034752",
@@ -4049,8 +4050,15 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-19T06:44:46.383098+00:00",
+  "ultima_revision": "2026-12-19T12:41:39.549924+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1173114692",
+      "artista": "Cres",
+      "titulo": "Lady Musgrave",
+      "tipo": "single",
+      "fecha": "2026-12-19"
+    },
     {
       "album_id": "1172653582",
       "artista": "Cyril Kamer",
