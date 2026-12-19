@@ -2692,6 +2692,7 @@
         "1167195262",
         "1173054462",
         "1173054482",
+        "1173276862",
         "499495531",
         "612607042",
         "614416682",
@@ -3882,6 +3883,7 @@
       "nombre": "Juaninacka",
       "deezer_id": "312424",
       "albums_vistos": [
+        "1173276912",
         "458817585",
         "559307832",
         "635149761",
@@ -4047,7 +4049,7 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-18T18:42:15.359748+00:00",
+  "ultima_revision": "2026-12-19T00:49:26.346158+00:00",
   "novedades_recientes": [
     {
       "album_id": "1172653582",
@@ -4104,27 +4106,6 @@
       "titulo": "Torre De Babel 20 Aniversario",
       "tipo": "álbum",
       "fecha": "2026-12-13"
-    },
-    {
-      "album_id": "1166998192",
-      "artista": "Sokram",
-      "titulo": "The Shadow of the Beast",
-      "tipo": "álbum",
-      "fecha": "2026-12-11"
-    },
-    {
-      "album_id": "1164979882",
-      "artista": "Quevedo",
-      "titulo": "PBR ELBAIFO",
-      "tipo": "single",
-      "fecha": "2026-12-11"
-    },
-    {
-      "album_id": "1156539631",
-      "artista": "Beret",
-      "titulo": "Dime",
-      "tipo": "single",
-      "fecha": "2026-12-11"
     }
   ]
 }
