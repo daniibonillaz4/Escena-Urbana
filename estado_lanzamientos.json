@@ -1472,6 +1472,7 @@
         "1132134351",
         "1135779751",
         "1139072171",
+        "1173719032",
         "130569632",
         "130735602",
         "201507482",
@@ -4050,7 +4051,7 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-19T12:41:39.549924+00:00",
+  "ultima_revision": "2026-12-19T18:33:41.128297+00:00",
   "novedades_recientes": [
     {
       "album_id": "1173114692",
@@ -4058,6 +4059,13 @@
       "titulo": "Lady Musgrave",
       "tipo": "single",
       "fecha": "2026-12-19"
+    },
+    {
+      "album_id": "1173719032",
+      "artista": "Fernando Costa",
+      "titulo": "Eu sou 7 Raios",
+      "tipo": "álbum",
+      "fecha": "2026-12-18"
     },
     {
       "album_id": "1172653582",
