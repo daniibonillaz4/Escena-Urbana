@@ -597,6 +597,7 @@
         "1134309871",
         "1138473481",
         "1138484301",
+        "1169143282",
         "221062922",
         "817398721",
         "822595611",
@@ -4037,6 +4038,7 @@
       "deezer_id": "993569",
       "albums_vistos": [
         "1127260731",
+        "1175830521",
         "249655982",
         "249656042",
         "249677222",
@@ -4054,8 +4056,22 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-25T00:51:26.847963+00:00",
+  "ultima_revision": "2026-12-25T06:58:48.260606+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1175830521",
+      "artista": "Pablo Pérez Rueda",
+      "titulo": "Mala Mía",
+      "tipo": "single",
+      "fecha": "2026-12-25"
+    },
+    {
+      "album_id": "1169143282",
+      "artista": "Aigor",
+      "titulo": "A Small Kind of Sadness",
+      "tipo": "single",
+      "fecha": "2026-12-25"
+    },
     {
       "album_id": "1175168461",
       "artista": "Santa Salut",
