@@ -4054,7 +4054,7 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2026-12-24T18:40:32.951125+00:00",
+  "ultima_revision": "2026-12-25T00:51:26.847963+00:00",
   "novedades_recientes": [
     {
       "album_id": "1175168461",
@@ -4118,20 +4118,6 @@
       "titulo": "Cartes Oblidades",
       "tipo": "single",
       "fecha": "2026-12-18"
-    },
-    {
-      "album_id": "1171270692",
-      "artista": "Cano",
-      "titulo": "King of the Coast",
-      "tipo": "álbum",
-      "fecha": "2026-12-17"
-    },
-    {
-      "album_id": "1160769091",
-      "artista": "Jimena Amarillo",
-      "titulo": "Una llanura",
-      "tipo": "single",
-      "fecha": "2026-12-17"
     }
   ]
 }
