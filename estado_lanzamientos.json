@@ -849,6 +849,7 @@
         "1107249262",
         "1157191001",
         "1166998192",
+        "1167040342",
         "536302352",
         "653489731",
         "662338761",
@@ -3987,6 +3988,7 @@
         "1132502791",
         "1141493411",
         "1144740571",
+        "1155225551",
         "156185082",
         "166389652",
         "412763757",
@@ -4060,8 +4062,22 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2027-01-01T00:52:42.507559+00:00",
+  "ultima_revision": "2027-01-01T07:02:48.379122+00:00",
   "novedades_recientes": [
+    {
+      "album_id": "1167040342",
+      "artista": "Sokram",
+      "titulo": "Fear of the Light",
+      "tipo": "álbum",
+      "fecha": "2027-01-01"
+    },
+    {
+      "album_id": "1155225551",
+      "artista": "Abram",
+      "titulo": "CARDINAL & MATON Guitars (Live Recording)",
+      "tipo": "álbum",
+      "fecha": "2027-01-01"
+    },
     {
       "album_id": "1177927141",
       "artista": "Delaossa",
