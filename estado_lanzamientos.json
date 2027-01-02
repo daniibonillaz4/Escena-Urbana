@@ -4062,7 +4062,7 @@
       "albums_vistos": []
     }
   },
-  "ultima_revision": "2027-01-01T18:42:18.532034+00:00",
+  "ultima_revision": "2027-01-02T05:36:56.504783+00:00",
   "novedades_recientes": [
     {
       "album_id": "1167040342",
@@ -4098,20 +4098,6 @@
       "titulo": "Ayuso",
       "tipo": "single",
       "fecha": "2026-12-28"
-    },
-    {
-      "album_id": "1175830521",
-      "artista": "Pablo Pérez Rueda",
-      "titulo": "Mala Mía",
-      "tipo": "single",
-      "fecha": "2026-12-25"
-    },
-    {
-      "album_id": "1169143282",
-      "artista": "Aigor",
-      "titulo": "A Small Kind of Sadness",
-      "tipo": "single",
-      "fecha": "2026-12-25"
     }
   ]
 }
